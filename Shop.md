@@ -4,7 +4,7 @@
 
 ## JSON ##
 
-   "_ID#-Shop": {
+    "_ID#-Shop": {
       "info": {
         "name": "LimeWear Clothing",
         "address": [
@@ -38,5 +38,6 @@
             }
           },
          }
-      },
-      .......... // Main Objects bellow are broken up in the main menu of this wiki.
+      }
+    }
+    .......... // Main Objects bellow are broken up in the main menu of this wiki.
