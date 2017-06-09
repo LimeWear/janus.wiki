@@ -1,37 +1,41 @@
 Welcome to the janus wiki!
 
-[] Artwork
+*Key: [ ] Not defined | [-] Partly Defined | [X] Defined*
 
-[] Color
+## Objects (*updated*)
 
-[] Communication
+[ ] Artwork
 
-[] Invoice
+[ ] Color
 
-[] Job
+[ ] Communication
 
-[] Note
+[ ] Invoice
 
-[-] Opportunity
+[ ] Job
 
-[-] Organization
+[ ] Note
 
-[-] Person
+[-] Opportunity (6/9)
 
-[x] Products
+[-] Organization (6/9)
 
-[] Proof
+[-] Person (6/9)
 
-[] Quote
+[x] Products (6/9)
 
-[] Service
+[ ] Proof
 
-[-] Shop
+[ ] Quote
 
-[] Task (Activity)
+[ ] Service
 
-[-] User
+[-] Shop (6/9)
 
-[] Vendor
+[ ] Task (Activity)
 
-[] WorkOrder
+[-] User (6/9)
+
+[ ] Vendor
+
+[ ] WorkOrder
