@@ -4,44 +4,44 @@
 
 ### info ###
 ### info:name ###
-  type: container
+  * type: container
  
 #### info:name:first ####
-  type: string
-  perms: Read, Write, Edit
-  generate: user
-  validate: string (a-z,A-Z), one word, no numbers
-  transform: Uppercase 
+  * type: string
+  * perms: Read, Write, Edit
+  * generate: user
+  * validate: string (a-z,A-Z), one word, no numbers
+  * transform: Uppercase 
   
 #### info:name:middle ####
-  type: string
-  perms: Read, Write, Edit
-  generate: user
-  validate: string (a-z,A-Z), one word, no numbers 
-  transform: Uppercase 
+  * type: string
+  * perms: Read, Write, Edit
+  * generate: user
+  * validate: string (a-z,A-Z), one word, no numbers 
+  * transform: Uppercase 
 
 #### info:name:last ####
-  type: string
-  perms: Read, Write, Edit
-  generate: user
-  validate: string (a-z,A-Z), one word,  no numbers
-  transform: Uppercase 
+  * type: string
+  * perms: Read, Write, Edit
+  * generate: user
+  * validate: string (a-z,A-Z), one word,  no numbers
+  * transform: Uppercase 
 
 #### info:name:full ####
-  type: string
-  perms: Read, Write, Edit
-  generate: compute | user
-  validate: string (a-z,A-Z), no numbers
-  transform: uppercase 
-  trigger: info:name:first (change), info:name:middle (change), info:name:last (change)
+  * type: string
+  * perms: Read, Write, Edit
+  * generate: compute | user
+  * validate: string (a-z,A-Z), no numbers
+  * transform: uppercase 
+  * trigger: info:name:first (change), info:name:middle (change), info:name:last (change)
 
 #### info:name:suffix ####
 #### info:name:salutation ####
 #### info:name:nickname ####
-  type: string
-  perms: Read, Write, Edit
-  generate: user
-  validate: string (a-z,A-Z,0-9), one word, no symbols
+  * type: string
+  * perms: Read, Write, Edit
+  * generate: user
+  * validate: string (a-z,A-Z,0-9), one word, no symbols
 
 
 ## JSON ##
