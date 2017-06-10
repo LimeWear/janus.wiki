@@ -3,6 +3,7 @@
 ## Properties ##
 
 ### info ###
+  * type: container
 ### info:name ###
   * type: container
  
