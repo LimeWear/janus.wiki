@@ -2,6 +2,17 @@
 
 ## Properties ##
 
+### info ###
+### info:name ###
+### info:name:first ###
+### info:name:middle ###
+### info:name:last ###
+### info:name:full ###
+### info:name:suffix ###
+### info:name:salutation ###
+### info:name:nickname ###
+
+
 ## JSON ##
 
       "Person": {
