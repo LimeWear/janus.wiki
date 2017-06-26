@@ -4,7 +4,7 @@
 
 ## JSON ##
 
-     "Product": {
+     "Products": {
         "brands": ["Gilden", "SportTek", "Port & Company"],
         "sizes": ["Small", "Medium", "Extra Large"],
         "type": ["T-Shirt", "Headwear", "Outerwear"],
