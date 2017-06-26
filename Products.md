@@ -6,7 +6,6 @@
 
      "Product": {
         "brands": ["Gilden", "SportTek", "Port & Company"],
-        "colors": ["Antique Sapphire", "Sports Grey", "Royal"],
         "sizes": ["Small", "Medium", "Extra Large"],
         "_#ID-Product-0": {
           "brand": "Gilden",
