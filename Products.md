@@ -7,6 +7,7 @@
      "Product": {
         "brands": ["Gilden", "SportTek", "Port & Company"],
         "sizes": ["Small", "Medium", "Extra Large"],
+        "type": ["T-Shirt", "Headwear", "Outerwear"],
         "_#ID-Product-0": {
           "brand": "Gilden",
           "style": "8000",
